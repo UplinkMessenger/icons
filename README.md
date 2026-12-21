@@ -1,4 +1,4 @@
-[![Uplink icons · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/icons.svg)](https://uplinkmessenger.com/tests/?repo=uplink-icons)
+[![Uplink icons · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/icons.svg)](https://uplinkmessenger.com/tests/?repo=icons)
 
 Use [AppIcon](lib/app_icon.dart) to draw Uplink’s Flutter icons in Glacier colors.
 
